@@ -213,7 +213,18 @@ form button:hover {
     width: 100%;
     max-width: 760px;
     margin-bottom: 20px;
+    
 }
+
+iframe,
+img[src*="map"] {
+    display: block;
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto 20px;
+    outline: 3px solid rgb(161, 126, 126);
+}
+
 
 /* Footer */
 footer {
